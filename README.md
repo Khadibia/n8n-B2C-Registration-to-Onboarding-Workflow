@@ -108,11 +108,6 @@ Example body your app should send:
 | **Mark Onboarding Expired1** | Data Table | `onboarding_status` = `expired` |
 | **Notify Applicant** | Gmail | HTML slot released |
 
-**Day counter expression** (in **Compute and Update Days Since Accepted**):
-
-```text
-{{ Math.floor((Date.now() - new Date($json.createdAt).getTime()) / 86400000) + 1 }}
-```
 
 ---
 
@@ -147,7 +142,5 @@ Create a table in n8n and wire it in **every** Data Table node (replace the plac
 6. Activate workflow; test form → screening → accept/decline paths.
 7. Test webhook: `POST` to your n8n webhook URL with `onboarding.completed`.
 8. Enable schedule for reminders.
-
-Detailed steps: [GitHub README](https://github.com/Khadibia/n8n-B2C-Registration-to-Onboarding-Workflow/blob/main/README.md).
 
 ---
